@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>👶 Babycare</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Special+Gothic+Condensed+One&display=swap" rel="stylesheet">
+
+  <!--css-->
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">👶 Babycare</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about us.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="pages.html" data-bs-toggle="dropdown">Pages</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="pages.html">Landing</a></li>
+              <li><a class="dropdown-item" href="FAQ.html">FAQ</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+</nav>
+<!-- CARDS SECTION -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Why Choose Us?</h2>
+      <p class="text-muted">Love, care & learning for your child 💕</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" data-aos="zoom-out">
+        <div class="card h-100 text-center">
+          <img src="./images/img4.jpg" class="card-img-top">
+          <div class="card-body">
+            <h3 class="fw-bold">01</h3>
+            <p class="special-gothic-condensed-one-regular">
+              Baby Care Solutions
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-out">
+        <div class="card h-100 text-center">
+          <img src="./images/img3.jpg" class="card-img-top">
+          <div class="card-body">
+            <h3 class="fw-bold">02</h3>
+            <p class="special-gothic-condensed-one-regular">
+              Learning & Development
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-out">
+        <div class="card h-100 text-center">
+          <img src="./images/img2.jpg" class="card-img-top">
+          <div class="card-body">
+            <h3 class="fw-bold">03</h3>
+            <p class="special-gothic-condensed-one-regular">
+              For ages 5 months – 6 years
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!---Caurosal--->
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/baby1.jpg" class="d-block w-100 heightt " alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./images/baby2.jpg" class="d-block w-100 heightt " alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./images/baby3.jpg" class="d-block w-100 heightt " alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- FOOTER -->
+<footer class="bg-dark text-light py-4">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>👶 Babycare</h5>
+        <p class="small">A cute website made with Bootstrap.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about us.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="pages.html" class="text-light text-decoration-none">Pages</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <p class="small">📧 hello@gmail.com</p>
+        <p class="small">📍 India</p>
+      </div>
+
+    </div>
+
+    <div class="text-center border-top border-secondary mt-3 pt-3">
+      <p class="small mb-0">© 2026 Babycare. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
